@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Label Artwork Catalogue</title><style>
+:root{--bg:#f6f5f2;--fg:#1d1d1f;--mut:#6b6b70;--line:#e2e0db;--acc:#d6187a}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,Segoe UI,sans-serif;background:var(--bg);color:var(--fg)}
+header{padding:32px 32px 16px;max-width:1400px;margin:auto}h1{margin:0 0 4px;font-size:28px}header p{margin:0;color:var(--mut)}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 32px}
+.bar>div{max-width:1400px;margin:auto;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input,select,button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:8px;padding:7px 12px;color:inherit}
+input{flex:1;min-width:200px}button{cursor:pointer}button b{color:var(--mut);font-weight:500}
+button.on{background:var(--fg);color:#fff;border-color:var(--fg)}button.on b{color:#bbb}
+input:focus-visible,select:focus-visible,button:focus-visible,.card:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+main{max-width:1400px;margin:auto;padding:24px 32px 48px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;color:inherit;text-decoration:none;transition:box-shadow .15s,transform .15s}
+.card:hover{box-shadow:0 8px 24px #0001;transform:translateY(-2px)}
+.th{height:240px;background:#fafafa;border-bottom:1px solid var(--line);display:grid;place-items:center;padding:10px}
+.th img{max-width:100%;max-height:220px;object-fit:contain}
+.meta{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}h2{margin:0;font-size:18px}.meta p{margin:0;color:var(--mut);font-size:13.5px}
+.tag{align-self:flex-start;font-size:11.5px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;padding:2px 8px;border-radius:99px}
+.t-care{background:#e6f0ff;color:#1d4ea8}.t-polybag{background:#e8f6ec;color:#1f6b35}.t-brand{background:#fdeaf3;color:#a3125c}.t-size{background:#fff3dc;color:#8a5a00}
+dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:6px 0 0;font-size:13px}dt{color:var(--mut)}dd{margin:0}
+.fn{margin-top:auto;padding-top:8px;font:12px ui-monospace,Consolas,monospace;color:var(--mut);word-break:break-all}
+#empty{display:none;grid-column:1/-1;text-align:center;color:var(--mut);padding:40px}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+@media print{.bar{display:none}.card{break-inside:avoid}}
+</style></head><body>
+<header><h1>Label Artwork Catalogue</h1><p>20 PDF files · care labels, polybag layouts and brand labels · click a card to open the PDF</p></header>
+<div class="bar"><div><input id="q" type="search" placeholder="Search brand, style, material…" aria-label="Search">
+<button data-f="" class="on">All <b>20</b></button><button data-f="Brand Label">Brand Label <b>1</b></button><button data-f="Care Label">Care Label <b>8</b></button><button data-f="Polybag">Polybag <b>10</b></button><button data-f="Size / Care Label">Size / Care Label <b>1</b></button>
+<select id="sort" aria-label="Sort"><option value="date-desc">Newest first</option><option value="date-asc">Oldest first</option><option value="brand">Brand A–Z</option></select></div></div>
+<main id="grid"><a class="card" href="!SOLID POLY LAYOUT 10-10-2026.pdf" target="_blank" data-type="Polybag" data-date="2026-10-10" data-brand="!solid" data-q="!solid polybag 17.5 × 13.5 cm bag · ldpe4 recycling mark · multilingual suffocation warning !solid poly layout 10-10-2026.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/_SOLID_POLY_LAYOUT_10_10_2026.jpg" alt="!Solid Polybag preview"></div>
+<div class="meta"><span class="tag t-polybag">Polybag</span><h2>!Solid</h2><p>17.5 × 13.5 cm bag · LDPE4 recycling mark · multilingual suffocation warning</p>
+<dl><dt>Date</dt><dd>2026-10-10</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>650 × 550 mm</dd><dt>Size</dt><dd>377 KB</dd></dl>
+<div class="fn">!SOLID POLY LAYOUT 10-10-2026.pdf</div></div></a><a class="card" href="40841179_CO_Bettwaesche_SAW_druck.pdf" target="_blank" data-type="Care Label" data-date="" data-brand="como (khg)" data-q="como (khg) care label bedding wash-care label 3.8 × 7.5 cm · 100% cotton · oeko-tex · art. 40841179 40841179_co_bettwaesche_saw_druck.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/40841179_CO_Bettwaesche_SAW_druck.jpg" alt="COMO (KHG) Care Label preview"></div>
+<div class="meta"><span class="tag t-care">Care Label</span><h2>COMO (KHG)</h2><p>Bedding wash-care label 3.8 × 7.5 cm · 100% cotton · OEKO-TEX · Art. 40841179</p>
+<dl><dt>Date</dt><dd>—</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>210 × 297 mm</dd><dt>Size</dt><dd>385 KB</dd></dl>
+<div class="fn">40841179_CO_Bettwaesche_SAW_druck.pdf</div></div></a><a class="card" href="APEX CARE LABEL  04-01-2024.pdf" target="_blank" data-type="Care Label" data-date="2024-01-04" data-brand="apex / decathlon" data-q="apex / decathlon care label kalenji ekiden one m shoes · china-market footwear label apex care label  04-01-2024.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/APEX_CARE_LABEL__04_01_2024.jpg" alt="Apex / Decathlon Care Label preview"></div>
+<div class="meta"><span class="tag t-care">Care Label</span><h2>Apex / Decathlon</h2><p>Kalenji EKIDEN ONE M shoes · China-market footwear label</p>
+<dl><dt>Date</dt><dd>2024-01-04</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>216 × 356 mm</dd><dt>Size</dt><dd>3.8 MB</dd></dl>
+<div class="fn">APEX CARE LABEL  04-01-2024.pdf</div></div></a><a class="card" href="ARMANI EXCHANGE CARE LABEL 04-01-26.pdf" target="_blank" data-type="Care Label" data-date="2026-01-04" data-brand="armani exchange" data-q="armani exchange care label 99% cotton 1% elastane · 4-page fold label · cn/tw text armani exchange care label 04-01-26.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/ARMANI_EXCHANGE_CARE_LABEL_04_01_26.jpg" alt="Armani Exchange Care Label preview"></div>
+<div class="meta"><span class="tag t-care">Care Label</span><h2>Armani Exchange</h2><p>99% cotton 1% elastane · 4-page fold label · CN/TW text</p>
+<dl><dt>Date</dt><dd>2026-01-04</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>210 × 297 mm</dd><dt>Size</dt><dd>888 KB</dd></dl>
+<div class="fn">ARMANI EXCHANGE CARE LABEL 04-01-26.pdf</div></div></a><a class="card" href="CARE LABEL 10-02-2025.pdf" target="_blank" data-type="Care Label" data-date="2025-02-10" data-brand="michael kors" data-q="michael kors care label 3 labels, 30 × 85 mm front/back · multilingual composition &amp; care care label 10-02-2025.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/CARE_LABEL_10_02_2025.jpg" alt="Michael Kors Care Label preview"></div>
+<div class="meta"><span class="tag t-care">Care Label</span><h2>Michael Kors</h2><p>3 labels, 30 × 85 mm front/back · multilingual composition &amp; care</p>
+<dl><dt>Date</dt><dd>2025-02-10</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>297 × 210 mm</dd><dt>Size</dt><dd>661 KB</dd></dl>
+<div class="fn">CARE LABEL 10-02-2025.pdf</div></div></a><a class="card" href="CARE LABEL 21-06-2025.pdf" target="_blank" data-type="Size / Care Label" data-date="2025-06-21" data-brand="blooming" data-q="blooming size / care label styles 20437091prn &amp; 20430035prn · 25 × 60 mm · 99% viscose 1% lurex · barcodes per size care label 21-06-2025.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/CARE_LABEL_21_06_2025.jpg" alt="Blooming Size / Care Label preview"></div>
+<div class="meta"><span class="tag t-size">Size / Care Label</span><h2>Blooming</h2><p>Styles 20437091PRN &amp; 20430035PRN · 25 × 60 mm · 99% viscose 1% lurex · barcodes per size</p>
+<dl><dt>Date</dt><dd>2025-06-21</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>297 × 210 mm</dd><dt>Size</dt><dd>605 KB</dd></dl>
+<div class="fn">CARE LABEL 21-06-2025.pdf</div></div></a><a class="card" href="Calvinklein CARE LABEL 16-07-2025.pdf" target="_blank" data-type="Care Label" data-date="2025-07-16" data-brand="calvin klein" data-q="calvin klein care label pvh multilingual care label set · 3 pages calvinklein care label 16-07-2025.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/Calvinklein_CARE_LABEL_16_07_2025.jpg" alt="Calvin Klein Care Label preview"></div>
+<div class="meta"><span class="tag t-care">Care Label</span><h2>Calvin Klein</h2><p>PVH multilingual care label set · 3 pages</p>
+<dl><dt>Date</dt><dd>2025-07-16</dd><dt>Pages</dt><dd>3</dd><dt>Artboard</dt><dd>210 × 297 mm</dd><dt>Size</dt><dd>779 KB</dd></dl>
+<div class="fn">Calvinklein CARE LABEL 16-07-2025.pdf</div></div></a><a class="card" href="DENNY ROSE JEANS  29-10-2026.pdf" target="_blank" data-type="Polybag" data-date="2026-10-29" data-brand="denny rose" data-q="denny rose polybag 13 × 8 cm print · pb-01-2026-18839 · 30×40+5 denny rose jeans  29-10-2026.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/DENNY_ROSE_JEANS__29_10_2026.jpg" alt="Denny Rose Polybag preview"></div>
+<div class="meta"><span class="tag t-polybag">Polybag</span><h2>Denny Rose</h2><p>13 × 8 cm print · PB-01-2026-18839 · 30×40+5</p>
+<dl><dt>Date</dt><dd>2026-10-29</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>658 × 490 mm</dd><dt>Size</dt><dd>254 KB</dd></dl>
+<div class="fn">DENNY ROSE JEANS  29-10-2026.pdf</div></div></a><a class="card" href="HOME STAR LABEL  18-10-2026.pdf" target="_blank" data-type="Brand Label" data-date="2026-10-18" data-brand="home star" data-q="home star brand label 6 × 12 cm brand label · hsme.sa.com home star label  18-10-2026.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/HOME_STAR_LABEL__18_10_2026.jpg" alt="Home Star Brand Label preview"></div>
+<div class="meta"><span class="tag t-brand">Brand Label</span><h2>Home Star</h2><p>6 × 12 cm brand label · hsme.sa.com</p>
+<dl><dt>Date</dt><dd>2026-10-18</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>297 × 210 mm</dd><dt>Size</dt><dd>1.1 MB</dd></dl>
+<div class="fn">HOME STAR LABEL  18-10-2026.pdf</div></div></a><a class="card" href="KOALABAY POLY DESIGN 25-09-2025.pdf" target="_blank" data-type="Polybag" data-date="2025-09-25" data-brand="koalabay" data-q="koalabay polybag 30 × 38 + 5 cm · front/back koalabay poly design 25-09-2025.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/KOALABAY_POLY_DESIGN_25_09_2025.jpg" alt="Koalabay Polybag preview"></div>
+<div class="meta"><span class="tag t-polybag">Polybag</span><h2>Koalabay</h2><p>30 × 38 + 5 cm · front/back</p>
+<dl><dt>Date</dt><dd>2025-09-25</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>650 × 500 mm</dd><dt>Size</dt><dd>785 KB</dd></dl>
+<div class="fn">KOALABAY POLY DESIGN 25-09-2025.pdf</div></div></a><a class="card" href="Lorentz clothing bd  POLY  29-09-2026.pdf" target="_blank" data-type="Polybag" data-date="2026-09-29" data-brand="lorentz clothing bd" data-q="lorentz clothing bd polybag 26 × 36 + 5 cm · made in bangladesh lorentz clothing bd  poly  29-09-2026.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/Lorentz_clothing_bd__POLY__29_09_2026.jpg" alt="Lorentz Clothing BD Polybag preview"></div>
+<div class="meta"><span class="tag t-polybag">Polybag</span><h2>Lorentz Clothing BD</h2><p>26 × 36 + 5 cm · Made in Bangladesh</p>
+<dl><dt>Date</dt><dd>2026-09-29</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>550 × 450 mm</dd><dt>Size</dt><dd>238 KB</dd></dl>
+<div class="fn">Lorentz clothing bd  POLY  29-09-2026.pdf</div></div></a><a class="card" href="MOGBUL&#x27;S POLY DESIGN  14-09-2026.pdf" target="_blank" data-type="Polybag" data-date="2026-09-14" data-brand="mogbul&#x27;s" data-q="mogbul&#x27;s polybag 10.5 × 13.5 + 2 in · &quot;everybody does, but nobody does like us&quot; mogbul&#x27;s poly design  14-09-2026.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/MOGBUL_S_POLY_DESIGN__14_09_2026.jpg" alt="Mogbul&#x27;s Polybag preview"></div>
+<div class="meta"><span class="tag t-polybag">Polybag</span><h2>Mogbul&#x27;s</h2><p>10.5 × 13.5 + 2 in · &quot;Everybody Does, But Nobody Does Like Us&quot;</p>
+<dl><dt>Date</dt><dd>2026-09-14</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>550 × 430 mm</dd><dt>Size</dt><dd>256 KB</dd></dl>
+<div class="fn">MOGBUL&#x27;S POLY DESIGN  14-09-2026.pdf</div></div></a><a class="card" href="MONCLER POLY DESIGN 01-03-2026.pdf" target="_blank" data-type="Polybag" data-date="2026-03-01" data-brand="moncler" data-q="moncler polybag 28 × 40 + 5 cm · front/back · suffocation warning moncler poly design 01-03-2026.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/MONCLER_POLY_DESIGN_01_03_2026.jpg" alt="Moncler Polybag preview"></div>
+<div class="meta"><span class="tag t-polybag">Polybag</span><h2>Moncler</h2><p>28 × 40 + 5 cm · front/back · suffocation warning</p>
+<dl><dt>Date</dt><dd>2026-03-01</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>600 × 500 mm</dd><dt>Size</dt><dd>274 KB</dd></dl>
+<div class="fn">MONCLER POLY DESIGN 01-03-2026.pdf</div></div></a><a class="card" href="NOTTING HIL POLY LAYOUT 14-07-2025.pdf" target="_blank" data-type="Polybag" data-date="2025-07-14" data-brand="notting hill" data-q="notting hill polybag 12 × 15.5 + 2 in · front/back notting hil poly layout 14-07-2025.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/NOTTING_HIL_POLY_LAYOUT_14_07_2025.jpg" alt="Notting Hill Polybag preview"></div>
+<div class="meta"><span class="tag t-polybag">Polybag</span><h2>Notting Hill</h2><p>12 × 15.5 + 2 in · front/back</p>
+<dl><dt>Date</dt><dd>2025-07-14</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>635 × 508 mm</dd><dt>Size</dt><dd>254 KB</dd></dl>
+<div class="fn">NOTTING HIL POLY LAYOUT 14-07-2025.pdf</div></div></a><a class="card" href="NOVIQUE CARE LABEL 29-05-2025.pdf" target="_blank" data-type="Care Label" data-date="2025-05-29" data-brand="novique" data-q="novique care label 100% cotton · care instructions · made in bangladesh novique care label 29-05-2025.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/NOVIQUE_CARE_LABEL_29_05_2025.jpg" alt="Novique Care Label preview"></div>
+<div class="meta"><span class="tag t-care">Care Label</span><h2>Novique</h2><p>100% cotton · care instructions · Made in Bangladesh</p>
+<dl><dt>Date</dt><dd>2025-05-29</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>297 × 210 mm</dd><dt>Size</dt><dd>356 KB</dd></dl>
+<div class="fn">NOVIQUE CARE LABEL 29-05-2025.pdf</div></div></a><a class="card" href="OCAGE POLY DESIGN 30-07-2025.pdf" target="_blank" data-type="Polybag" data-date="2025-07-30" data-brand="ocage" data-q="ocage polybag 30 × 40 + 5 cm · front/back parts ocage poly design 30-07-2025.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/OCAGE_POLY_DESIGN_30_07_2025.jpg" alt="Ocage Polybag preview"></div>
+<div class="meta"><span class="tag t-polybag">Polybag</span><h2>Ocage</h2><p>30 × 40 + 5 cm · front/back parts</p>
+<dl><dt>Date</dt><dd>2025-07-30</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>700 × 550 mm</dd><dt>Size</dt><dd>241 KB</dd></dl>
+<div class="fn">OCAGE POLY DESIGN 30-07-2025.pdf</div></div></a><a class="card" href="PUMA CARE LABEL 04-03-2026.pdf" target="_blank" data-type="Care Label" data-date="2026-03-04" data-brand="puma" data-q="puma care label multilingual (eu/ua/ro…) care instructions puma care label 04-03-2026.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/PUMA_CARE_LABEL_04_03_2026.jpg" alt="Puma Care Label preview"></div>
+<div class="meta"><span class="tag t-care">Care Label</span><h2>Puma</h2><p>Multilingual (EU/UA/RO…) care instructions</p>
+<dl><dt>Date</dt><dd>2026-03-04</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>210 × 297 mm</dd><dt>Size</dt><dd>3.0 MB</dd></dl>
+<div class="fn">PUMA CARE LABEL 04-03-2026.pdf</div></div></a><a class="card" href="Prima Power POLY DESIGN 10-09-2025.pdf" target="_blank" data-type="Polybag" data-date="2025-09-10" data-brand="prima power" data-q="prima power polybag 30 × 40 + 5 cm · size m · front/back prima power poly design 10-09-2025.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/Prima_Power_POLY_DESIGN_10_09_2025.jpg" alt="Prima Power Polybag preview"></div>
+<div class="meta"><span class="tag t-polybag">Polybag</span><h2>Prima Power</h2><p>30 × 40 + 5 cm · size M · front/back</p>
+<dl><dt>Date</dt><dd>2025-09-10</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>650 × 500 mm</dd><dt>Size</dt><dd>256 KB</dd></dl>
+<div class="fn">Prima Power POLY DESIGN 10-09-2025.pdf</div></div></a><a class="card" href="ROOKIES POLY 23-08-2025.pdf" target="_blank" data-type="Polybag" data-date="2025-08-23" data-brand="rookies" data-q="rookies polybag suffocation warning · mfg. raisha accessories, tejgaon, dhaka rookies poly 23-08-2025.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/ROOKIES_POLY_23_08_2025.jpg" alt="Rookies Polybag preview"></div>
+<div class="meta"><span class="tag t-polybag">Polybag</span><h2>Rookies</h2><p>Suffocation warning · mfg. Raisha Accessories, Tejgaon, Dhaka</p>
+<dl><dt>Date</dt><dd>2025-08-23</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>650 × 500 mm</dd><dt>Size</dt><dd>305 KB</dd></dl>
+<div class="fn">ROOKIES POLY 23-08-2025.pdf</div></div></a><a class="card" href="www.calvinklein.com   18-06-2026.pdf" target="_blank" data-type="Care Label" data-date="2026-06-18" data-brand="calvin klein" data-q="calvin klein care label multilingual wash &amp; dry instructions www.calvinklein.com   18-06-2026.pdf">
+<div class="th"><img loading="lazy" src="catalogue_thumbs/www_calvinklein_com___18_06_2026.jpg" alt="Calvin Klein Care Label preview"></div>
+<div class="meta"><span class="tag t-care">Care Label</span><h2>Calvin Klein</h2><p>Multilingual wash &amp; dry instructions</p>
+<dl><dt>Date</dt><dd>2026-06-18</dd><dt>Pages</dt><dd>1</dd><dt>Artboard</dt><dd>297 × 210 mm</dd><dt>Size</dt><dd>765 KB</dd></dl>
+<div class="fn">www.calvinklein.com   18-06-2026.pdf</div></div></a><div id="empty">No matching files.</div></main>
+<script>
+const g=document.getElementById('grid'),q=document.getElementById('q'),s=document.getElementById('sort'),cs=[...g.querySelectorAll('.card')];let f='';
+function run(){const t=q.value.toLowerCase().trim();let n=0;
+ cs.sort((a,b)=>s.value==='brand'?a.dataset.brand.localeCompare(b.dataset.brand):(s.value==='date-asc'?1:-1)*a.dataset.date.localeCompare(b.dataset.date));
+ cs.forEach(c=>{const ok=(!f||c.dataset.type===f)&&(!t||c.dataset.q.includes(t));c.hidden=!ok;n+=ok;g.insertBefore(c,document.getElementById('empty'))});
+ document.getElementById('empty').style.display=n?'none':'block'}
+document.querySelectorAll('.bar button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.bar button').forEach(x=>x.classList.remove('on'));b.classList.add('on');f=b.dataset.f;run()});
+q.oninput=run;s.onchange=run;run();
+</script></body></html>
